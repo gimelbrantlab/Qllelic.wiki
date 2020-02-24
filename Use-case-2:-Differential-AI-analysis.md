@@ -1,20 +1,20 @@
-> The markdown for this use case is available via [this link](https://github.com/gimelbrantlab/QCumber/wiki/markdowns/QCumber_Manual_UseCase2_DifferentialAI.Rmd).
+> The markdown for this use case is available via [this link](https://github.com/gimelbrantlab/Qllelic/wiki/markdowns/Qllelic_Manual_UseCase2_DifferentialAI.Rmd).
 
 Prepare the environment...
 
 ``` r 
-library("QCumber")
+library("Qllelic")
 library("tidyverse")
 
-# To install QCumber:
-# devtools::install_github("gimelbrantlab/QCumber")
+# To install Qllelic:
+# devtools::install_github("gimelbrantlab/Qllelic")
 ```
 
 ...including data files with allelic counts
 
 ``` bash
-wget -nc https://github.com/gimelbrantlab/QCumber/wiki/data/UNTREATED_processed_gene.v3.1.txt
-wget -nc https://github.com/gimelbrantlab/QCumber/wiki/data/TREATED_processed_gene.v3.1.txt
+wget -nc https://github.com/gimelbrantlab/Qllelic/wiki/data/UNTREATED_processed_gene.v3.1.txt
+wget -nc https://github.com/gimelbrantlab/Qllelic/wiki/data/TREATED_processed_gene.v3.1.txt
 # in a case of any error, please download directly, following the link  
 ```
 
@@ -35,7 +35,7 @@ We have 2 samples, control cells and cells treated with 10µM 5-aza-dC.
 | 1       | Control             | 2                   |
 | 2       | Treated             | 2                   |
  
-Design matrix describes the experiment, enabling convenient access to input parameters for _QCumber_ functions.
+Design matrix describes the experiment, enabling convenient access to input parameters for _Qllelic_ functions.
 
 ``` r
 experimentNames <- c("Control (sampled subset)", "Treated (sampled subset)")
@@ -84,7 +84,7 @@ gg_AI <- ggplot(na.omit(aiTable),
            coord_fixed() 
 gg_AI
 ```
-![pic1](https://github.com/gimelbrantlab/QCumber/wiki/img/ucase2_ai.png)
+![pic1](https://github.com/gimelbrantlab/Qllelic/wiki/img/ucase2_ai.png)
 
 
 Calculate QCC-corrected confidence intervals (CI) for AI values for all genes. 
@@ -159,4 +159,4 @@ ggplot(na.omit(diffAI$Output), aes(AI_1, AI_2)) +
         legend.position="right") +
   coord_fixed()
 ```
-![pic2](https://github.com/gimelbrantlab/QCumber/wiki/img/ucase2_diff.png)
+![pic2](https://github.com/gimelbrantlab/Qllelic/wiki/img/ucase2_diff.png)
