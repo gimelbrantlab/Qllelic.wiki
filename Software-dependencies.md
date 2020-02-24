@@ -1,8 +1,8 @@
 Dependencies:
 
-1. QCumber dependencies: R packages `utils`, `stats`
+1. Qllelic dependencies: R packages `utils`, `stats`
 
-1. To install QCumber from GitHub: R package `devtools`
+1. To install Qllelic from GitHub: R package `devtools`
 
 1. To plot figures in worked examples: R package `tidyverse`
 

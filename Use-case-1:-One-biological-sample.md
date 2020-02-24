@@ -1,19 +1,19 @@
-> The markdown for this use case is available via [this link](https://github.com/gimelbrantlab/QCumber/wiki/markdowns/QCumber_Manual_UseCase1_OneSample.Rmd).
+> The markdown for this use case is available via [this link](https://github.com/gimelbrantlab/Qllelic/wiki/markdowns/Qllelic_Manual_UseCase1_OneSample.Rmd).
 
 Prepare the environment...
 
 ``` r
-library("QCumber")
+library("Qllelic")
 library("tidyverse")
 
-# To install QCumber:
-# devtools::install_github("gimelbrantlab/QCumber")
+# To install Qllelic:
+# devtools::install_github("gimelbrantlab/Qllelic")
 ```
 
 ...including data files with allelic counts
 
 ``` bash
-wget -nc https://github.com/gimelbrantlab/QCumber/wiki/data/UNTREATED_processed_gene.v3.1.txt
+wget -nc https://github.com/gimelbrantlab/Qllelic/wiki/data/UNTREATED_processed_gene.v3.1.txt
 # in a case of any error, please download directly, following the link  
 ```
 
@@ -33,7 +33,7 @@ We analyse here control cells sample.
 |---------|---------------------|---------------------|
 | 1       | Control             | 2                   |
  
-Design matrix describes the experiment, enabling convenient access to input parameters for _QCumber_ functions.
+Design matrix describes the experiment, enabling convenient access to input parameters for _Qllelic_ functions.
 
 ``` r
 experimentNames <- c("Control (sampled subset)")
@@ -91,7 +91,7 @@ gg_AI <- ggplot(na.omit(aicovTable),
            coord_fixed() 
 gg_AI
 ```
-![pic1](https://github.com/gimelbrantlab/QCumber/wiki/img/ucase1_ai.png)
+![pic1](https://github.com/gimelbrantlab/Qllelic/wiki/img/ucase1_ai.png)
 
 
 We then calculate AI confidence intervals for each gene in our samples. We construct 95%-CIs around AIs and get the resulting classification finding the genes demonstrating statistical difference with 50:50.
@@ -194,7 +194,7 @@ gg_test <- lapply(1:length(designMatrix$experimentNames), function(i){
 
 gg_test[[1]]
 ```
-![pic2](https://github.com/gimelbrantlab/QCumber/wiki/img/ucase1_btqcc.png)
+![pic2](https://github.com/gimelbrantlab/Qllelic/wiki/img/ucase1_btqcc.png)
 
 ***
 
